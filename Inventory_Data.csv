@@ -1,0 +1,10 @@
+Product_Name,Category,Current_Stock,Reorder_Level,Cost_Price,Selling_Price,Expiry_Days_Left,Historical_Daily_Sales
+Spinach,Leafy Greens,45,50,20,35,2,25
+Tomatoes,Fruits,120,100,40,60,4,40
+Onions,Tubers,300,200,30,50,14,20
+Sukuma Wiki,Leafy Greens,30,60,15,25,1,35
+Cabbage,Leafy Greens,80,70,50,80,5,15
+Carrots,Tubers,150,100,45,70,10,25
+Potatoes,Tubers,500,400,25,45,20,50
+Mangoes,Fruits,40,60,60,100,3,20
+Bananas,Fruits,100,80,30,50,2,30
